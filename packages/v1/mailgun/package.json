@@ -20,13 +20,13 @@
   "license": "MIT",
   "dependencies": {
     "form-data": "4.0.6",
-    "mailgun.js": "14.1.0",
-    "sanitize-html": "2.18.1"
+    "mailgun.js": "14.1.1",
+    "sanitize-html": "2.18.2"
   },
   "devDependencies": {
-    "@types/node": "26.6.5",
+    "@types/node": "26.6.11",
     "@types/sanitize-html": "2.16.2",
     "typescript": "7.0.2",
-    "vitest": "5.0.5"
+    "vitest": "5.1.2"
   }
 }
